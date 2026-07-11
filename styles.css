@@ -1,0 +1,68 @@
+body {
+    background-color:rosybrown;
+    font-family: Arial, sans-serif; 
+}
+
+.business-card {
+    background-color: rgb(254, 241, 241); /* Add this line! */
+    width: 300px;
+    padding: 20px;
+    margin-top: 100px;
+    margin-right: auto;
+    margin-left: auto;
+    text-align: center;
+    font-size: 15px;
+    border: 5px solid gray;
+}
+
+.profile-image {
+    max-width: 60%;
+    border: 3px solid rgb(214, 206, 206);
+    box-sizing: border-box;
+}
+
+.business-card-info {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.business-card-contacts {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.full-name {
+    font-size: 25px;
+    color: rgb(75, 74, 74);
+}
+
+.designation {
+    font-size: 20px;
+    color: rgb(118, 113, 113);
+}
+
+.company {
+    font-size: 15px;
+    color: rgb(154, 148, 148);
+}
+
+p {
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+a {
+    text-decoration: none;
+    margin-right: 5%;
+    margin-left: 5%;
+}
+
+.social-media a{
+    font-size: 15px;
+    color: rgb(130, 0, 0);
+    margin-top: -5px;
+}
+
+.social-media h2{
+    font-size: 25px;
+}
